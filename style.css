@@ -1,0 +1,383 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    height: 100vh;
+    background-image: url("headerbg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+
+}
+
+.navbar {
+    width: 100%;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+}
+
+.logo a {
+    margin: 20px 45px;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.logo a:hover {
+    color: yellow;
+}
+
+.head ul {
+    margin: 5px 15px;
+}
+
+.logo {
+    float: left;
+    margin-top: 5px;
+}
+
+.head {
+    float: right;
+}
+
+.clear {
+    clear: both;
+}
+
+.head ul li {
+    margin-top: 10px;
+    padding-left: 50px;
+    list-style: none;
+    display: inline-block;
+    text-align: center;
+
+}
+
+.head ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.head a:hover {
+    color: yellow;
+}
+
+.text {
+    text-align: center;
+    margin-top: 60px;
+    padding: 40px;
+}
+
+.text h1 {
+    font-size: 50px;
+    font-weight: 900;
+    padding: 30px;
+    margin-top: 100px;
+    color: white;
+
+}
+
+.line {
+    border: 1px solid aquamarine;
+    padding-left: 80px;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+
+.text p {
+    font-size: 25px;
+    padding: 30px;
+    color: white;
+    line-height: 1.5;
+}
+
+.btn {
+    margin-top: 1px;
+    padding: 30px;
+    text-align: center;
+}
+
+.btn button {
+    background-color: transparent;
+    color: rgb(215, 211, 211);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px white solid;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn button:hover {
+    background: grey;
+}
+
+#design {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #dbdadab7;
+}
+
+#design h2 {
+    font-size: 35px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 10px;
+}
+
+#design p {
+    font-size: 28px;
+    color: #A0A0A0;
+    line-height: 1.5;
+    text-align: center;
+}
+
+#design h2 {
+    margin-top: 30px;
+    margin: 10px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#about {
+    margin: 30px;
+    padding: 20px 0;
+    background-color: white;
+}
+
+#about .icon .icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 30px;
+    margin: 30px;
+}
+
+#about .icon .icons .i i {
+    margin: auto;
+    width: 80px;
+    height: 80px;
+    background-color: darkcyan;
+    color: white;
+    font-size: 20px;
+}
+
+#about .icon .icons .i i:hover {
+    background-color: orange;
+    color: black;
+    transition: 0.5s;
+}
+
+.i i {
+    padding: 30px;
+    margin: 20px;
+}
+
+.i h3 {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.i p {
+    font-size: 25px;
+    color: #A0A0A0;
+    line-height: 1.1;
+    text-align: center;
+    font-weight: 700;
+}
+
+#project {
+    height: 100vh;
+    background-color: #dbdadab7;
+    margin: 50px 0;
+    padding: 40px 0;
+    text-align: center;
+
+}
+
+.project .content-text {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+}
+
+.content-text h2 {
+    color: rgb(103, 96, 96);
+}
+
+.content-text p {
+    color: rgba(76, 75, 75, 0.295);
+}
+
+.project {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.project .img {
+    width: 70%;
+    margin: 10px 20px;
+    margin-left: 190px;
+
+}
+
+.img img {
+    width: 30%;
+    float: left;
+    border-radius: 20%;
+    margin: 10px 10px;
+}
+
+.alr {
+    clear: both;
+}
+
+.img img:hover {
+    transform: scale(0.9);
+    transition: 0.5s;
+}
+.img:has(img:hover) img:not(:hover){
+    filter: blur(5px);
+}
+
+#contact {
+    text-align: center;
+    background-image: url(image/contactbg.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin-top: 35px;
+}
+
+#contact .container {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+#contact h1 {
+    color: white;
+    font-size: 30px;
+    letter-spacing: 2px;
+    padding-top: 50px;
+    font-weight: bold;
+}
+
+#contact p {
+    font-size: 15px;
+    margin: 20px auto 50px auto;
+    letter-spacing: 1px;
+    color: gray;
+    width: 50%;
+    font-weight: 400;
+}
+
+#contact .form {
+    width: 50%;
+    margin: 0px auto;
+}
+
+.form input,
+textarea {
+    width: 100%;
+    padding: 10px 10px;
+    margin: 5px 0px;
+    background-color: transparent;
+    border: grey solid 1px;
+    border-radius: 10px;
+    resize: none;
+}
+
+.form .checkbox {
+    margin: 10px 10px;
+    width: 20px;
+    display: inline;
+}
+
+.check span {
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 7px;
+    display: inline;
+}
+
+.send {
+    justify-content: space-between;
+    display: flex;
+}
+
+.form button {
+    padding: 10px 40px;
+    background-color: transparent;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.form button:hover {
+    background-color: rgba(178, 240, 240, 0.308);
+    transition: 0.8s;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.alpha {
+    height: 100vh;
+    background-color: rgba(37, 37, 71, 0.8);
+}
+
+.container {
+    width: 100%;
+    padding: 30px;
+}
+
+.container .cobyright {
+    float: left;
+
+}
+
+.cobyright a {
+    color: rgb(108, 107, 107);
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 17px;
+    font-weight: 900;
+    margin-left: 10px;
+}
+
+.container .appliction-i {
+    float: right;
+}
+.appliction-i a{
+    color: royalblue;
+    font-size: 20px;
+    margin-right: 10px;
+}
+.xlr {
+    clear: both;
+}
